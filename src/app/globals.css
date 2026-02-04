@@ -1,0 +1,168 @@
+
+@import 'tailwindcss';
+@import "tw-animate-css";
+
+@theme {
+  --color-bg-100: #0B0E14;
+  --color-bg-200: #151C2C;
+  --color-bg-300: #1E293B;
+  --color-bg-stripe: #1A1F26;
+
+  --color-txt-100: #F8FAFC;
+  --color-txt-200: #94A3B8;
+  --color-txt-300: #64748B;
+  --color-txt-placeholder: #475569;
+
+  --color-acc-100: #D4AF37;
+  --color-acc-200: #3B82F6;
+  --color-fb-error: #EF4444;
+
+  --color-acc-300: #10B981;
+  --color-acc-400: #FF4E64;
+  --color-warning: #FBBF24;
+
+  --color-action-buy: #38BDF8;
+  --color-action-sell: #FB923C;
+  --color-action-buy-muted: rgba(56, 189, 248, 0.2);
+  --color-action-sell-muted: rgba(251, 146, 60, 0.2);
+
+  --color-brand-400: #E5B84B;
+  --color-brand-500: #D4AF37;
+  --color-brand-600: #B8941F;
+
+  --radius: 0.625rem;
+  --color-background: var(--color-bg-100);
+  --color-foreground: var(--color-txt-100);
+  --color-card: var(--color-bg-200);
+  --color-card-foreground: var(--color-txt-100);
+  --color-popover: var(--color-bg-200);
+  --color-popover-foreground: var(--color-txt-100);
+  --color-primary: var(--color-acc-100);
+  --color-primary-foreground: var(--color-txt-100);
+  --color-secondary: var(--color-acc-200);
+  --color-secondary-foreground: var(--color-txt-100);
+  --color-muted: var(--color-bg-300);
+  --color-muted-foreground: var(--color-txt-100);
+  --color-accent: var(--color-bg-300);
+  --color-accent-foreground: var(--color-txt-100);
+  --color-destructive: var(--color-fb-error);
+  --color-border: var(--color-bg-300);
+  --color-input: var(--color-bg-300);
+  --color-ring: var(--color-acc-100);
+  --color-chart-1: var(--color-acc-100);
+  --color-chart-2: var(--color-acc-200);
+  --color-chart-3: var(--color-bg-100);
+  --color-chart-4: var(--color-bg-200);
+  --color-chart-5: var(--color-bg-300);
+  --color-sidebar: var(--color-bg-100);
+  --color-sidebar-foreground: var(--color-txt-100);
+  --color-sidebar-primary: var(--color-acc-100);
+  --color-sidebar-primary-foreground: var(--color-bg-100);
+  --color-sidebar-accent: var(--color-acc-200);
+  --color-sidebar-accent-foreground: var(--color-txt-100);
+  --color-sidebar-border: var(--color-bg-300);
+  --color-sidebar-ring: var(--color-acc-100);
+
+  /* Trading semantic colors */
+  /* Result colors (profit/loss, win/lose) use trade colors */
+  --color-profit: var(--color-trade-buy);
+  --color-loss: var(--color-trade-sell);
+  --color-win: var(--color-trade-buy);
+  --color-lose: var(--color-trade-sell);
+  /* Direction colors (long/short, buy/sell action) use action colors */
+  --color-long: var(--color-action-buy);
+  --color-short: var(--color-action-sell);
+
+  --spacing-s-100: 4px;
+  --spacing-s-200: 8px;
+  --spacing-s-300: 12px;
+  --spacing-m-400: 16px;
+  --spacing-m-500: 20px;
+  --spacing-m-600: 24px;
+  --spacing-l-700: 32px;
+  --spacing-l-800: 48px;
+  --spacing-l-900: 64px;
+
+  --font-size-h1: 3rem; 
+  --font-size-h2: 2.25rem; 
+  --font-size-h3: 1.5rem; 
+  --font-size-body: 1rem; 
+  --font-size-small: 0.875rem; 
+  --font-size-tiny: 0.75rem;
+
+  --screen-xs: 480px;
+  --screen-sm: 640px;
+  --screen-md: 768px;
+  --screen-lg: 1024px;
+  --screen-xl: 1280px;
+  --screen-2xl: 1536px;
+
+  --box-shadow-small: 0 1px 2px rgb(0 0 0 / 0.1);
+  --box-shadow-medium: 0 4px 6px rgb(0 0 0 / 0.1), 0 2px 4px rgb(0 0 0 / 0.06);
+  --box-shadow-large: 0 10px 15px rgb(0 0 0 / 0.1), 0 4px 6px rgb(0 0 0 / 0.05);
+  --box-shadow-xl: 20px 25px rgb(0 0 0 / 0.1), 0 10px 10px rgb(0 0 0 / 0.04);
+  --box-shadow-inner: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+}
+
+/* Light Theme Overrides */
+[data-theme="light"] {
+  --color-bg-100: #F8FAFC;
+  --color-bg-200: #F1F5F9;
+  --color-bg-300: #E2E8F0;
+  --color-bg-stripe: #EDF2F7;
+
+  --color-txt-100: #0F172A;
+  --color-txt-200: #475569;
+  --color-txt-300: #64748B;
+  --color-txt-placeholder: #94A3B8;
+
+  --color-acc-100: #B8941F;
+  --color-acc-200: #2563EB;
+  --color-fb-error: #DC2626;
+
+  --color-trade-buy: #059669;
+  --color-trade-sell: #DC2626;
+  --color-trade-buy-muted: rgba(5, 150, 105, 0.15);
+  --color-trade-sell-muted: rgba(220, 38, 38, 0.15);
+
+  --color-action-buy: #0284C7;
+  --color-action-sell: #EA580C;
+  --color-action-buy-muted: rgba(2, 132, 199, 0.15);
+  --color-action-sell-muted: rgba(234, 88, 12, 0.15);
+
+  --color-brand-400: #D4AF37;
+  --color-brand-500: #B8941F;
+  --color-brand-600: #996F00;
+
+  --color-background: var(--color-bg-100);
+  --color-foreground: var(--color-txt-100);
+  --color-card: var(--color-bg-200);
+  --color-card-foreground: var(--color-txt-100);
+  --color-popover: var(--color-bg-200);
+  --color-popover-foreground: var(--color-txt-100);
+  --color-primary: var(--color-acc-100);
+  --color-primary-foreground: var(--color-bg-100);
+  --color-secondary: var(--color-acc-200);
+  --color-secondary-foreground: var(--color-bg-100);
+  --color-muted: var(--color-bg-300);
+  --color-muted-foreground: var(--color-txt-300);
+  --color-accent: var(--color-bg-300);
+  --color-accent-foreground: var(--color-txt-100);
+  --color-destructive: var(--color-fb-error);
+  --color-border: var(--color-bg-300);
+  --color-input: var(--color-bg-300);
+  --color-ring: var(--color-acc-100);
+  --color-chart-1: var(--color-acc-100);
+  --color-chart-2: var(--color-acc-200);
+  --color-chart-3: var(--color-bg-300);
+  --color-chart-4: var(--color-bg-200);
+  --color-chart-5: var(--color-bg-100);
+  --color-sidebar: var(--color-bg-100);
+  --color-sidebar-foreground: var(--color-txt-100);
+  --color-sidebar-primary: var(--color-acc-100);
+  --color-sidebar-primary-foreground: var(--color-bg-100);
+  --color-sidebar-accent: var(--color-acc-200);
+  --color-sidebar-accent-foreground: var(--color-bg-100);
+  --color-sidebar-border: var(--color-bg-300);
+  --color-sidebar-ring: var(--color-acc-100);
+}

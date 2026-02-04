@@ -1,0 +1,10 @@
+ignoredBuiltDependencies:
+  - protobufjs
+  - sharp
+  - tesseract.js
+  - unrs-resolver
+
+onlyBuiltDependencies:
+  - '@parcel/watcher'
+  - '@swc/core'
+  - esbuild
